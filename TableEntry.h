@@ -24,7 +24,7 @@ class TableEntry {
         template <typename U>
         friend bool operator !=(const TableEntry<U> &t1, const TableEntry<U> &t2);
         template <typename U>
-        friend std::ostream operator <<(std::ostream &out, const TableEntry<U> &t);
+        friend std::ostream& operator <<(std::ostream &out, const TableEntry<U> &t);
 };
 
 /* IMPLEMENTACIÓN SOBRECARGA DE OPERADORES */
