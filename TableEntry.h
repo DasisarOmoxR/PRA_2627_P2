@@ -48,8 +48,8 @@ std::ostream& operator <<(std::ostream &out, const TableEntry<V> &t) {
 }
 /* IMPLEMENTACIÓN PARTE 2 SOBRECARGA DE OPERADORES */
 template <typename V>
-bool operator <(const TableEntry<V> &t1, const TableEntry<V> &t2) { return (t1.value < t2.value); }
+bool operator <(const TableEntry<V> &t1, const TableEntry<V> &t2) { return (t1.key < t2.key); }
 template <typename V>
-bool operator >(const TableEntry<V> &t1, const TableEntry<V> &t2) { return (t1.value > t2.value); }
+bool operator >(const TableEntry<V> &t1, const TableEntry<V> &t2) { return (t1.key > t2.key); }
 
 #endif
